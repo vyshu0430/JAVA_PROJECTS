@@ -1,0 +1,23 @@
+@'
+# Java / build
+*.class
+target/
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Node
+node_modules/
+
+# logs
+*.log
+'@ > .gitignore
+
+'Initial project README' > README.md
